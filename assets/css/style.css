@@ -1,0 +1,136 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: rgb(65, 62, 62);
+    text-align: center;
+    padding-top: 15px;
+}
+
+#registerSection{
+    width: 30%;
+    background-color: white;
+    display: inline-block;
+    text-align: justify;
+    padding: 10px;
+    border-radius: 15px;
+    border: 2px solid rgb(52 155 32);
+}
+
+#registerSection h1{
+    background: linear-gradient(to right, red, blue);
+    display: inline-block;
+    background-clip: text;
+    color: transparent;
+}
+
+#registerSection p{
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+#registerSection span{
+    color: red;
+}
+
+form{
+    text-align: center;
+    padding-top: 10px;
+}
+
+.smallInput{
+    width: 45%;
+    display: inline-block;
+    text-align: justify;
+}
+
+input{
+    width: 90%;
+    height: 20px;
+    background:linear-gradient(to right, yellow, green);
+    border: none;
+    border-radius: 30px;
+    margin-bottom: 10px;
+}
+
+.bigInput{
+    width: 90%;
+    display: inline-block;
+    text-align: justify;
+}
+
+.checkboxInput{
+    text-align: justify;
+    font-size: 10px;
+    padding-left: 15px;
+}
+
+.checkboxInput input{
+    width: 15px;
+    vertical-align: sub;
+}
+
+.checkboxInput label{
+    vertical-align: super;
+}
+
+.submit button{
+    width: 35%;
+    height: 25px;
+    background: linear-gradient(to left, red, yellow);
+    color: white;
+    border: none;
+    box-shadow: 0 0 5px 3px #0014ff;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.submit button:hover{
+    height: 30px;
+    box-shadow: 0 0 5px 3px #000000 inset;
+}
+
+.submit button:focus{
+    border: 3px solid red;
+    background: blue;
+    color: white;
+    box-shadow: none;
+}
+
+input::placeholder{
+    color: blue;
+}
+
+.bigInput input , .smallInput input{
+    padding-left: 20px;
+}
+
+.radioBox{
+    text-align: justify;
+    width: 45%;
+    padding-left: 15px;
+}
+
+.genderInput{
+    text-align: center;
+    margin-top: 5px;
+}
+
+.genderInput input{
+    width: 15px;
+    margin-right: 5px;
+}
+
+.genderInput label{
+    vertical-align: super;
+}
+
+@media (max-width:420px) {
+    #registerSection{
+        width: 100%;
+    }
+}
